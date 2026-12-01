@@ -1,0 +1,87 @@
+{
+    "title": "Forgotten Collaborators",
+    "media": [
+        {
+            "file": "Holy Ghost",
+            "type": "audio",
+            "info": "",
+            "feature": true,
+            "title": "Holy Ghost"
+        },
+        {
+            "file": "1am",
+            "type": "audio",
+            "info": "",
+            "title": "1am"
+        },
+        {
+            "file": "Unconditional Love",
+            "type": "audio",
+            "title": "Unconditional Love"
+        },
+        {
+            "file": "More Than All My Words",
+            "type": "audio",
+            "title": "More Than All My Words"
+        },
+        {
+            "file": "Time Wasted.wav",
+            "type": "audio",
+            "title": "Time Wasted.wav"
+        },
+        {
+            "file": "Across The Universe (Cover).mp3",
+            "type": "audio",
+            "info": "<p>Of course not as good as the OG.</p>",
+            "title": "Across The Universe (Cover).mp3"
+        },
+        {
+            "file": "Message",
+            "type": "audio",
+            "title": "Message"
+        },
+        {
+            "file": "broke all the mirrors",
+            "type": "audio",
+            "info": "<p>I am the screamer on this track.</p>",
+            "title": "broke all the mirrors"
+        },
+        {
+            "file": "car sample",
+            "type": "audio",
+            "info": "<p>Drum sounds made by banging a car wheel.</p>",
+            "title": "car sample"
+        },
+        {
+            "file": "preta.mp3",
+            "type": "audio",
+            "info": "<p>Featured on Dharma-fi.</p>",
+            "title": "preta.mp3"
+        }
+    ],
+    "cover": "forgottencollaborators.jpg",
+    "theme": {
+        "titleStyle": "span",
+        "backgroundColor": "#000000",
+        "primaryColor": "#ff001e",
+        "primaryAltColor": "#ff001e",
+        "secondaryColor": "#38002a",
+        "highlightColor": "#434343",
+        "primaryTextColor": "#ff001e",
+        "primaryAltTextColor": "#838383",
+        "previewStripeColor1": "#3f3f3f",
+        "previewStripeColor2": "#2c2c2c",
+        "linkColor": "#838383",
+        "layoutStyle": "vertical",
+        "infoStyle": "overlaid",
+        "overlayTextColor": "#ffffff",
+        "overlayBackgroundColor": "#00000080",
+        "hideInfoDropdown": false,
+        "contentWidth": "400",
+        "coverSize": "480",
+        "nativePlayer": true,
+        "customCSS": ""
+    },
+    "description": "<p>A list of collaborative tracks by ADV05, I have made in collaboration with other artists where I have lost track (pun intended) of who I worked with.&nbsp;</p>",
+    "loopModeDefault": "none"
+}
